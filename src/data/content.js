@@ -10,7 +10,7 @@ export const profile = {
     "Backend Engineer",
   ],
   tagline:
-    "Final-year CS student at VIT Vellore building scalable backend systems and full-stack applications — from REST APIs to cloud-deployed MERN apps on AWS.",
+    "Final-year CS student at VIT Vellore building scalable backend systems and full-stack applications-from REST APIs to cloud-deployed MERN apps on AWS.",
   location: "Vellore, Tamil Nadu, India",
   email: "sharma.divyansh2005@gmail.com",
   resumeUrl: "/resume.pdf", // replace public/resume.pdf with your actual resume
@@ -26,7 +26,7 @@ export const profile = {
 };
 
 export const education = {
-  degree: "B.Tech, Computer Science & Engineering (Core)",
+  degree: "B.Tech, Computer Science & Engineering ",
   school: "VIT Vellore",
   focus: "C++ · DSA · MERN · AWS",
   status: "Final Year Student",
@@ -206,7 +206,7 @@ export const terminalLines = [
   { type: "cmd", text: "npm run build" },
   { type: "out", text: "compiling experience.tsx ... done" },
   { type: "out", text: "compiling projects.tsx ... done" },
-  { type: "success", text: "✓ build ready — open to SDE roles, 2026" },
+  { type: "success", text: "✓ build ready - open to SDE roles, 2026" },
 ];
 
 export const codeSnippets = [
