@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-void text-paper font-body antialiased;
+    transition: background-color 0.4s ease, color 0.4s ease;
+  }
+
+  body.light {
+    @apply bg-cloud text-graphite;
+  }
+
+  ::selection {
+    background: #ff7733;
+    color: #0a0a0b;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a30;
+    border-radius: 8px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #ff7733;
+  }
+
+  /* Visible keyboard focus everywhere */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #ff7733;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .kicker {
+    @apply font-mono text-xs uppercase tracking-[0.25em] text-signal;
+  }
+
+  .section-shell {
+    @apply mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-10;
+  }
+
+  .glass {
+    background: rgba(19, 19, 22, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  body.light .glass {
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+  }
+
+  .form-input {
+    @apply w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 text-sm text-paper placeholder:text-fog/50 focus:border-signal/50 outline-none transition-colors;
+  }
+
+  body.light .form-input {
+    @apply bg-black/[0.03] border-black/10 text-graphite;
+  }
+}
+
+/* Animated background grid */
+.bg-grid {
+  background-image: linear-gradient(rgba(255, 119, 51, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 119, 51, 0.07) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+body.light .bg-grid {
+  background-image: linear-gradient(rgba(255, 119, 51, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 119, 51, 0.12) 1px, transparent 1px);
+}
+
+.grid-fade {
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, transparent 0%, #0a0a0b 75%);
+}
+
+body.light .grid-fade {
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, transparent 0%, #fafaf8 75%);
+}
+/* ── Light mode text fixes ── */
+body.light {
+  --tw-text-opacity: 1;
+}
+
+body.light .text-fog {
+  color: #52525B;
+}
+
+body.light .text-paper {
+  color: #18181B;
+}
+
+body.light .border-white\/10 {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+body.light .border-white\/05 {
+  border-color: rgba(0, 0, 0, 0.05);
+}
+
+body.light .bg-white\/5 {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+body.light .text-paper\/80 {
+  color: #27272A;
+}
+
+body.light .text-fog\/90 {
+  color: #3F3F46;
+}
+
+body.light .text-fog\/60 {
+  color: #71717A;
+}
+
+body.light .text-fog\/40 {
+  color: #A1A1AA;
+}
